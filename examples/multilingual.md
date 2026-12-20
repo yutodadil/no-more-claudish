@@ -8,4 +8,9 @@ Examples are illustrative, not replacement rules. Keep the source language unles
 | Español | Se procedió a efectuar una verificación general. | Las pruebas unitarias pasaron en CI. No se probó en un dispositivo Android. | Si no consta qué pruebas se ejecutaron, no atribuyas resultados a CI ni al dispositivo. |
 | Español | Esta herramienta no se limita a un solo modelo. | Omitir si no afecta a la instalación ni al uso. | Si la compatibilidad determina qué instalar, indica qué modelos admite y las diferencias pertinentes. |
 
+## State the uncertainty that matters
+
+- **English:** “The error rate rose, so we paused the rollout. We don't know the cause yet; we'll check the logs before restarting.” Keep the uncertainty because it explains what happens next.
+- **Español:** «Las pruebas unitarias pasaron. Antes de publicar, falta probarlo en un dispositivo Android». No añadas una advertencia genérica sobre todos los escenarios posibles; indica qué falta comprobar para decidir si se publica.
+
 See also [Japanese examples](ja.md).
