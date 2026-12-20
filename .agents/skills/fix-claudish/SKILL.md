@@ -1,13 +1,13 @@
 ---
 name: fix-claudish
-description: "明示的に呼び出されたときだけ、指定された既存の日本語の文書・報告・UI文言を点検し、不自然なAIの言い換えを意味と挙動を保って直す。"
+description: Only on explicit invocation, review or revise specified text in any language for awkward AI wording and misplaced detail without changing meaning or behavior.
 ---
 
-# 既存の成果物を直す
+# Revise only the requested text
 
-1. 対象のファイルや段落、読み手、用途を特定する。対象が分からない場合は確認し、リポジトリ全体を対象にしない。「指摘だけ」なら編集しない。本文が貼られただけなら修正文を返し、勝手にファイルを作らない。
-2. 周辺の文章と正式表記を読む。読み手が何を指すか迷う箇所、定着した用語の無理な言い換え、何を確認したか曖昧な報告を拾う。たとえばリリースの「番 2.4.1」は「v2.4.1」にできるが、「出し先」は公開・共有・出力のどれか分からなければ直さない。
-3. 修正の依頼がある場合は、意味を変えない最小限の差分を作る。事実、数値、未検証の留保、引用、コード、リンク先、プレースホルダー、API名や識別子を保つ。コードや設定では文章の箇所だけを扱い、実際のUIラベルや挙動は、依頼対象に含まれる場合だけ変える。機械的な一括置換はしない。
-4. 元の成果物と比べ、条件、数値、リンク、構造が変わっていないか確認する。編集した箇所と代表的な修正理由を短く返す。裏取りが必要な箇所は、作業や試験を実施したことにせず「要確認」とする。
+1. Identify the target, audience, purpose, and language. Ask if the target is unclear; do not default to the whole repository. If asked only to flag problems, don't edit. If given pasted text, return the revision without creating a file.
+2. Read the surrounding text and use its language, register, and established terms unless the user names a different audience or locale. Preserve language switches and official names. If an unfamiliar expression might be intentional or local usage, flag it rather than guessing. Do not translate by default or apply a replacement list.
+3. Separate awkward wording from misplaced detail. Start with the reader's decision or action. Remove redundant lines and unneeded caveats. Keep the facts, numbers, units, warnings, uncertainty, and conditions needed for the task. Move reference details only if the destination is verified, accessible, and within the edit scope; otherwise keep unique details or propose a move without making it.
+4. Compare the result with the source. Preserve direct quotes, code, link targets, identifiers, placeholders, and behavior. Change actual UI labels only if requested. Report what changed and why, without implying that unperformed tests or checks were done.
 
-変更する必要がなければ、そのまま返す。文体の好みだけで別の口調に書き直さない。
+If no edit helps, leave the text unchanged. Prefer the smallest change that makes the point easier to find.
