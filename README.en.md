@@ -1,11 +1,11 @@
 # no-more-claudish
 
-Two skills for clear AI writing in the reader's language. They address awkward paraphrases of familiar terms and details that bury what the reader needs.
+Two skills for clear AI writing. They address awkward paraphrases of familiar terms and details that bury what the reader needs.
 
 [日本語](README.md)
 
 - [`no-more-claudish`](.agents/skills/no-more-claudish/SKILL.md): Use while drafting replies, reports, and documents.
-- [`fix-claudish`](.agents/skills/fix-claudish/SKILL.md): Invoke manually to review or revise specified text. It does not translate by default.
+- [`fix-claudish`](.agents/skills/fix-claudish/SKILL.md): Invoke manually to review or revise specified text.
 
 Keep decisions, required steps, and meaningful caveats in the main text. Put reference-only details where readers can find them when needed. See [examples](examples/multilingual.md).
 
