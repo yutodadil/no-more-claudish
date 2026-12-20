@@ -18,6 +18,8 @@ AIの文章を、読み手が必要な情報をすぐ見つけられる形に整
 
 [日本語の用例](examples/ja.md)・[英語とスペイン語の用例](examples/multilingual.md)。追加するときは、原文、修正案、読み手と用途、直さない条件を記録します。実例に個人情報や非公開情報がある場合は、架空例に置き換えます。
 
-[OpenAIの研究](https://openai.com/index/human-oversight-of-ai-research/)では、研究者でもAIがどんな判断をしたか把握しにくい場面がありました。AIの報告を読む人が、何をしたのかや判断の理由を見つけやすくするために、このSkillを作りました。
+[OpenAIの研究](https://openai.com/index/human-oversight-of-ai-research/)では、研究者でもAIがどんな判断をしたか把握しにくい場面がありました。
+
+AI特有の言い回しが広まると、人も使うようになり、やがて日本語で当たり前の表現になるかもしれません。そう考えたことが、このSkillを作ったきっかけです。
 
 [Agent Skills形式](https://agentskills.io/specification) · [Codex](https://learn.chatgpt.com/docs/build-skills) · [Claude Code](https://code.claude.com/docs/en/skills) · [ライセンス](LICENSE)
