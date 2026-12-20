@@ -1,13 +1,14 @@
 ---
 name: no-more-claudish
-description: "日本語の返答、作業報告、README、PR説明、UI文言を書くときに、不自然な言い換えを避け、何をしたか・どう確認したかを伝える。"
+description: Write clear, natural replies, reports, documentation, PR descriptions, and UI text in the reader's language. Avoid awkward paraphrases and details that obscure the point.
 ---
 
-# 読み手が判断できる日本語を書く
+# Write for the reader's decision
 
-- 読み手がすでに使っている用語、製品やUIの正式表記、分野で定着した用語を優先する。カタカナ語を避けるためだけに別の日本語を作らない。リリースなら「バージョン 2.4.1」か「v2.4.1」。番号を指す「第3番」は直さない。
-- 一語だけでは何を指すか決まらないときは具体化する。「出し先」は文脈により「公開先」「共有先」「出力先」。決められないなら推測で置き換えない。「物差し」は技術説明なら「評価基準」が明確なこともあるが、比喩として自然なら残す。
-- 作業報告は結果から書く。結果の意味を変える判断、確認方法、残る未確認事項だけ添える。「動作確認済み」で済ませず、「CIの単体テストは成功。Android実機は未確認」のように分ける。記録のない試験・理由・承認は補わない。
-- 発言の引用、コード、コマンド、API名、バージョン値、パス、正式なラベルは保つ。UIラベルそのものの改善を頼まれた場合は、UIと手順書のどちらを変えるのかを確認する。
+- Use the requested language and locale. Otherwise follow the surrounding document for edits and the reader's language for replies. In mixed-language content, preserve each passage's language unless asked to translate. Use terms familiar to that audience and official labels as written. If usage is uncertain, prefer a verified term from the product or document rather than inventing one.
+- Start with what the reader needs to know, decide, or do. For a status report, lead with the outcome and keep the verification scope and outstanding checks that change what the result means.
+- For each detail, ask what the reader would misunderstand or do differently without it. Cut boilerplate, repeated caveats, and qualifications to claims nobody made. Keep requirements, limitations, warnings, and uncertainty where they affect the reader's decision.
+- Put reference-only detail in a clearly labeled, verified source the reader can reach. For example, keep required setup in a README and put a complete limits table in the operator guide. In the operator guide itself those numbers may be the point. If no suitable source exists, keep necessary facts in place rather than deleting them or linking to an unverified destination.
+- Preserve direct quotes, code, identifiers, version values, placeholders, and official UI labels. Do not invent facts, tests, reasons, or approvals.
 
-送る前に一度読み返し、分かりにくい語だけ直す。自然な言い回しまで揃えたり、短い返答に確認項目を列挙したりしない。
+Read once for the main point and the next action. Don't impose a word limit or rewrite natural expressions just to make the text more uniform.
